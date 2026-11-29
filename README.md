@@ -27,7 +27,7 @@
 <h3 align="center">
   You can find me on the “Russian Server No. 1”; most often, I’m on the “Dandy’s World” and “Forsakens” zones. Besides these FDs, I’m also on Sonic the Hedgehog, Hell’s Bells, various Minecraft FDs such as Verity, Lynch, in the Circus of Freaks, and in My Little Pony.
   <p align="center">
-  <img src="49a63b714efb79e2c5e633597e9f8c11.jpg" width="100%">
+  <img src="809e0bc124553c1251821874f87f1498.jpg" width="100%">
 </p>
   <h3 align="center">
  My favorite characters in Dandy’s World: COSMO, SPROUT, Shelly, Vee, Lowie, Yatta, Fin.
