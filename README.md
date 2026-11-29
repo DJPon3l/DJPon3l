@@ -29,6 +29,8 @@
  My favorite characters in Dandy’s World: COSMO, SPROUT, Shelly, Vee, Looye, Yatta, Fin. ★
 
   <p align="center">
+     Most often, I’m called Miner Cosmo :3
+  <p align="center">
      <img src="ec1320d9170966761f358df5895d3907.jpg" width="100%">
    <p align="left">
    C+H — maybe… probably? W2i — preferably. Copying skins — NO. fruitcake fruitcake fruitcake fruitcake fruitcake fruitcake fruitcake. I JUST LOVE FRUITCAKE࿔💕
