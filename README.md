@@ -10,7 +10,8 @@
   </tr>
 </table>
 <h1 align="center">★ COSMO ★ </h1>
-
+<p align="center">
+  <img src="unnamed.gif">
 <p align="center">
   <img src="549be3f922de4f979c17b06cabc97657.jpg" width="100%">
 </p>
