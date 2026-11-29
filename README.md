@@ -33,7 +33,7 @@
   <p align="center">
      <img src="ec1320d9170966761f358df5895d3907.jpg" width="100%">
    <p align="left">
-   C+H — maybe… probably? W2i — preferably. Copying skins — NO. fruitcake fruitcake fruitcake fruitcake fruitcake fruitcake fruitcake. I JUST LOVE FRUITCAKE࿔💕
+   C+H — maybe… probably? W2i — preferably. Copying skins — NO. Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake. I JUST LOVE FRUITCAKE࿔💕
 </p>
 <p align="center">
   Bye-bye :3
