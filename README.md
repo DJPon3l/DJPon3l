@@ -26,7 +26,7 @@
   <img src="809e0bc124553c1251821874f87f1498.jpg" width="100%">
 </p>
   <h3 align="center">
- My favorite characters in Dandy’s World: COSMO, SPROUT, Shelly, Vee, Lowie, Yatta, Fin.
+ My favorite characters in Dandy’s World: COSMO, SPROUT, Shelly, Vee, Looye, Yatta, Fin. ★
 
   <p align="center">
      <img src="ec1320d9170966761f358df5895d3907.jpg" width="100%">
