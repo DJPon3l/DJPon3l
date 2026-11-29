@@ -21,7 +21,7 @@
 </h3>
 
 <h3 align="center">
-  You can find me on the “Russian Server No. 1”; most often, I’m on the “Dandy’s World” and “Forsakens” zones. Besides these FDs, I’m also on Sonic the Hedgehog, Hell’s Bells, various Minecraft FDs such as Verity, Lynch, in the Circus of Freaks, and in My Little Pony.
+  You can find me on the “Russian Server No. 1”; most often, I’m on the “Dandy’s World” and “Forsakens” zones. Besides these FDs, I’m also on Sonic the Hedgehog, Hell’s Bells, various Minecraft FDs such as Verity, Lynch, in the Circus of Freaks, My Little Pony and in the Marvel universe and the Avengers.
   <p align="center">
   <img src="809e0bc124553c1251821874f87f1498.jpg" width="100%">
 </p>
