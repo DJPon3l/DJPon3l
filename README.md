@@ -16,10 +16,6 @@
   <img src="549be3f922de4f979c17b06cabc97657.jpg" width="100%">
 </p>
 
-<p align="center">
-  <img src="ИМЯ_ПЕРВОГО_РАЗДЕЛИТЕЛЯ.gif">
-</p>
-
 <h3 align="center">
   Hi!!! My name is Midnight, I’m 17 years old.
 </h3>
