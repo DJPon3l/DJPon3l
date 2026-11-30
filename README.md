@@ -45,7 +45,7 @@
  <p align="center">
    I love rabbits so much, they’re so cute and affectionate!!!
    <p align="center">
-     (I love all animals, they’re all so cute) :3
+     (I like all animals, they’re very cute.)
 <p align="center">
  <img src="feaf3124fdf0d9a1825c0f93262b8fce.gif">
  <p align="center">
