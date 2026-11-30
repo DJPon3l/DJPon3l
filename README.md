@@ -38,8 +38,13 @@
 <p align="center">
   Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake. I JUST LOVE FRUITCAKE࿔💕
 </p>
-<p align="center">
-  Bye-bye :3
  <p align="center">
  <img src="d352da598c7a499ee968f5c61939f892.gif">
- 
+ <p align="center">
+ <img src="rabbit.gif">
+ <p align="center">
+   I love rabbits so much, they’re so cute and affectionate!!!
+<p align="center">
+ <img src="feaf3124fdf0d9a1825c0f93262b8fce.gif">
+ <p align="center">
+  Bye-bye :3
