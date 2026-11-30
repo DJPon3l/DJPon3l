@@ -1,4 +1,3 @@
-![Profile views](https://komarev.com)
 <table>
   <tr>
     <td width="50%" valign="top">
