@@ -4,7 +4,7 @@
       <img src="cosmo-dandys-world-cosmo-dandy's-world.gif" width="100%">
     </td>
     <td width="50%" valign="top">
-      <h2> strawberry rolls </h2>
+      <h2> 𝔰𝔱𝔯𝔞𝔴𝔟𝔢𝔯𝔯𝔶 𝔯𝔬𝔩𝔩𝔰 </h2>
       <img spr="images.jpe" width="100%">
     </td>
   </tr>
