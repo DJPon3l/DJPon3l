@@ -29,7 +29,7 @@
  𝑀𝑦 𝑓𝑎𝑣𝑜𝑟𝑖𝑡𝑒 𝑐ℎ𝑎𝑟𝑎𝑐𝑡𝑒𝑟𝑠 𝑖𝑛 𝐷𝑎𝑛𝑑𝑦’𝑠 𝑊𝑜𝑟𝑙𝑑: 𝐶𝑂𝑆𝑀𝑂, 𝑆𝑃𝑅𝑂𝑈𝑇, 𝑆ℎ𝑒𝑙𝑙𝑦, 𝑉𝑒𝑒, 𝐿𝑜𝑜𝑦𝑒, 𝑌𝑎𝑡𝑡𝑎, 𝐹𝑖𝑛. ★
 
   <p align="center">
-     Most often, I’m called mainer Cosmo :3
+     𝑀𝑜𝑠𝑡 𝑜𝑓𝑡𝑒𝑛, 𝐼’𝑚 𝑐𝑎𝑙𝑙𝑒𝑑 𝑚𝑎𝑖𝑛𝑒𝑟 𝐶𝑜𝑠𝑚𝑜 :3
   <p align="center">
      <img src="ec1320d9170966761f358df5895d3907.jpg" width="100%">
    <p align="left">
@@ -49,4 +49,4 @@
 <p align="center">
  <img src="feaf3124fdf0d9a1825c0f93262b8fce.gif">
  <p align="center">
-  Bye-bye :3
+  ℬ𝓎ℯ-𝒷𝓎ℯ :3
