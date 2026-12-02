@@ -9,7 +9,7 @@
     </td>
   </tr>
 </table>
-<h1 align="center">★ COSMO ★ </h1>
+<h1 align="center">★ 𝒞𝒪𝒮ℳ𝒪 ★ </h1>
 <p align="center">
   <img src="unnamed.gif">
 <p align="center">
@@ -21,31 +21,31 @@
 </h3>
 
 <h3 align="center">
-  You can find me on the “Russian Server No. 1”; most often, I’m on the “Dandy’s World” and “Forsakens” zones. Besides these FDs, I’m also on Sonic the Hedgehog, Hell’s Bells, various Minecraft FDs such as Verity, Lynch, in the Circus of Freaks, My Little Pony, in the Marvel universe and the Avengers.
+  𝑌𝑜𝑢 𝑐𝑎𝑛 𝑓𝑖𝑛𝑑 𝑚𝑒 𝑜𝑛 𝑡ℎ𝑒 “𝑅𝑢𝑠𝑠𝑖𝑎𝑛 𝑆𝑒𝑟𝑣𝑒𝑟 𝑁𝑜. 1”; 𝑚𝑜𝑠𝑡 𝑜𝑓𝑡𝑒𝑛, 𝐼’𝑚 𝑜𝑛 𝑡ℎ𝑒 “𝐷𝑎𝑛𝑑𝑦’𝑠 𝑊𝑜𝑟𝑙𝑑” 𝑎𝑛𝑑 “𝐹𝑜𝑟𝑠𝑎𝑘𝑒𝑛𝑠” 𝑧𝑜𝑛𝑒𝑠. 𝐵𝑒𝑠𝑖𝑑𝑒𝑠 𝑡ℎ𝑒𝑠𝑒 𝐹𝐷𝑠, 𝐼’𝑚 𝑎𝑙𝑠𝑜 𝑜𝑛 𝑆𝑜𝑛𝑖𝑐 𝑡ℎ𝑒 𝐻𝑒𝑑𝑔𝑒ℎ𝑜𝑔, 𝐻𝑒𝑙𝑙’𝑠 𝐵𝑒𝑙𝑙𝑠, 𝑣𝑎𝑟𝑖𝑜𝑢𝑠 𝑀𝑖𝑛𝑒𝑐𝑟𝑎𝑓𝑡 𝐹𝐷𝑠 𝑠𝑢𝑐ℎ 𝑎𝑠 𝑉𝑒𝑟𝑖𝑡𝑦, 𝐿𝑦𝑛𝑐ℎ, 𝑖𝑛 𝑡ℎ𝑒 𝐶𝑖𝑟𝑐𝑢𝑠 𝑜𝑓 𝐹𝑟𝑒𝑎𝑘𝑠, 𝑀𝑦 𝐿𝑖𝑡𝑡𝑙𝑒 𝑃𝑜𝑛𝑦, 𝑖𝑛 𝑡ℎ𝑒 𝑀𝑎𝑟𝑣𝑒𝑙 𝑢𝑛𝑖𝑣𝑒𝑟𝑠𝑒 𝑎𝑛𝑑 𝑡ℎ𝑒 𝐴𝑣𝑒𝑛𝑔𝑒𝑟𝑠.
   <p align="center">
   <img src="809e0bc124553c1251821874f87f1498.jpg" width="100%">
 </p>
   <h3 align="center">
- My favorite characters in Dandy’s World: COSMO, SPROUT, Shelly, Vee, Looye, Yatta, Fin. ★
+ 𝑀𝑦 𝑓𝑎𝑣𝑜𝑟𝑖𝑡𝑒 𝑐ℎ𝑎𝑟𝑎𝑐𝑡𝑒𝑟𝑠 𝑖𝑛 𝐷𝑎𝑛𝑑𝑦’𝑠 𝑊𝑜𝑟𝑙𝑑: 𝐶𝑂𝑆𝑀𝑂, 𝑆𝑃𝑅𝑂𝑈𝑇, 𝑆ℎ𝑒𝑙𝑙𝑦, 𝑉𝑒𝑒, 𝐿𝑜𝑜𝑦𝑒, 𝑌𝑎𝑡𝑡𝑎, 𝐹𝑖𝑛. ★
 
   <p align="center">
      Most often, I’m called mainer Cosmo :3
   <p align="center">
      <img src="ec1320d9170966761f358df5895d3907.jpg" width="100%">
    <p align="left">
-    C+H — maybe… probably? W2i — preferably. Copying skins — NO.
+    𝐶+𝐻 — 𝑚𝑎𝑦𝑏𝑒… 𝑝𝑟𝑜𝑏𝑎𝑏𝑙𝑦? 𝑊2𝑖 — 𝑝𝑟𝑒𝑓𝑒𝑟𝑎𝑏𝑙𝑦. 𝐶𝑜𝑝𝑦𝑖𝑛𝑔 𝑠𝑘𝑖𝑛𝑠 — 𝑁𝑂.
 </p>
 <p align="center">
-  Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake Fruitcake. I JUST LOVE FRUITCAKE࿔💕
+  𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒. 𝐼 𝐽𝑈𝑆𝑇 𝐿𝑂𝑉𝐸 𝐹𝑅𝑈𝐼𝑇𝐶𝐴𝐾𝐸࿔💕
 </p>
  <p align="center">
  <img src="d352da598c7a499ee968f5c61939f892.gif">
  <p align="center">
  <img src="rabbit.gif">
  <p align="center">
-   I love rabbits so much, they’re so cute and affectionate!!!
+   𝐼 𝑙𝑜𝑣𝑒 𝑟𝑎𝑏𝑏𝑖𝑡𝑠 𝑠𝑜 𝑚𝑢𝑐ℎ, 𝑡ℎ𝑒𝑦’𝑟𝑒 𝑠𝑜 𝑐𝑢𝑡𝑒 𝑎𝑛𝑑 𝑎𝑓𝑓𝑒𝑐𝑡𝑖𝑜𝑛𝑎𝑡𝑒!!!
    <p align="center">
-     (I like all animals, they’re very cute.)
+     (𝐼 𝑙𝑖𝑘𝑒 𝑎𝑙𝑙 𝑎𝑛𝑖𝑚𝑎𝑙𝑠, 𝑡ℎ𝑒𝑦’𝑟𝑒 𝑣𝑒𝑟𝑦 𝑐𝑢𝑡𝑒.)
 <p align="center">
  <img src="feaf3124fdf0d9a1825c0f93262b8fce.gif">
  <p align="center">
