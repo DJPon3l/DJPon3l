@@ -17,7 +17,7 @@
 </p>
 
 <h3 align="center">
-  Hi!!! My name is Midnight, I’m 17 years old.
+  ℋ𝒾!!! ℳ𝓎 𝓃𝒶𝓂ℯ 𝒾𝓈 ℳ𝒾𝒹𝓃𝒾ℊ𝒽𝓉, ℐ’𝓂 17 𝓎ℯ𝒶𝓇𝓈 ℴ𝓁𝒹.
 </h3>
 
 <h3 align="center">
