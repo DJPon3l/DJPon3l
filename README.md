@@ -31,7 +31,7 @@
   <p align="center">
      𝑀𝑜𝑠𝑡 𝑜𝑓𝑡𝑒𝑛, 𝐼’𝑚 𝑐𝑎𝑙𝑙𝑒𝑑 𝑚𝑎𝑖𝑛𝑒𝑟 𝐶𝑜𝑠𝑚𝑜 :3
   <p align="center">
-     <img src="ec1320d9170966761f358df5895d3907.jpg" width="100%">
+     <img src="https://github.com/DJPon3l/DJPon3l/blob/main/hCb_TyhpsJM1ldxg1VgNYrXdLDfatxQrbVl1fdYfjMWmK3WjdLg3IBE4RLHv2G8nLLLYG0PfjRN-zioks94WQN4o.jpg" width="100%">
    <p align="left">
     𝐶+𝐻 — 𝑚𝑎𝑦𝑏𝑒… 𝑝𝑟𝑜𝑏𝑎𝑏𝑙𝑦? 𝑊2𝑖 — 𝑝𝑟𝑒𝑓𝑒𝑟𝑎𝑏𝑙𝑦. 𝐶𝑜𝑝𝑦𝑖𝑛𝑔 𝑠𝑘𝑖𝑛𝑠 — 𝑁𝑂.
 </p>
