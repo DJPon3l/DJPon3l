@@ -1,9 +1,15 @@
-<table>
+<p align="left">
+  <img src="ссылка_на_картинку_1.png" width="180" />
+  <img src="ссылка_на_картинку_2.png" width="180" />
+  <img src="ссылка_на_картинку_3.png" width="180" />
+  <img src="ссылка_на_картинку_4.png" width="180" />
+</p>
+  <table>
   <tr>
     <td width="50%" valign="top">
       <img src="cosmo-dandys-world-cosmo-dandy's-world.gif" width="100%">
     </td>
-    <td width="50%" valign="top">
+  <td width="50%" valign="top">
       <h2> 𝔰𝔱𝔯𝔞𝔴𝔟𝔢𝔯𝔯𝔶 𝔯𝔬𝔩𝔩𝔰 </h2>
       <img spr="images.jpe" width="100%">
     </td>
