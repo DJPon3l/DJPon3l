@@ -1,8 +1,10 @@
-<p align="left">
-  <img src="ссылка_на_картинку_1.png" width="180" />
-  <img src="ссылка_на_картинку_2.png" width="180" />
-  <img src="ссылка_на_картинку_3.png" width="180" />
-  <img src="ссылка_на_картинку_4.png" width="180" />
+<table>
+ <tr>
+   <p align="left">
+  <img src="2b759d8e0679a9d88be870c938936397.jpg" width="78" />
+  <img src="fda547c78ece91713a368a24405895db.jpg" width="85" />
+  <img src="6cac24d5522265ebbb2dea0020ae4f2f.jpg" width="100" />
+  <img src="afe6ba8d7be728a791ff2f489b8236d9.jpg" width="100" /> <h3 align="center"> тум тум тум сагур
 </p>
   <table>
   <tr>
