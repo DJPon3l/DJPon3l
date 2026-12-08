@@ -1,18 +1,4 @@
-<table>
- <tr>
-   <p align="left">
-  <img src="dandy's-world-sprout.gif" width="80" />
-  <img src="dandys-world-dandy-world.gif" width="60" />
-  <img src="looey-yatta.gif" width="60" />
-  <img src="dandys-world-tamers.gif" width="60" /> <h3 align="center"> Тум тум тум сагур
-</p>
-   <table>
- <tr>
-   <p align="left">
-  <img src="forsaken-guest-1337-forsaken-roblox.gif" width="90" />
-  <img src="shedletsky-forsaken-roblox.gif" width="70" />
-  <img src="forsaken-roblox-forsaken (1).gif" width="70" />
-  <img src="forsaken-roblox-forsaken.gif" width="60" /> <h3 align="center"> Тралалео тралала
+
   <table>
   <tr>
     <td width="50%" valign="top">
