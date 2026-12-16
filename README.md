@@ -43,8 +43,6 @@
  <img src="rabbit.gif">
  <p align="center">
    𝐼 𝑙𝑜𝑣𝑒 𝑟𝑎𝑏𝑏𝑖𝑡𝑠 𝑠𝑜 𝑚𝑢𝑐ℎ, 𝑡ℎ𝑒𝑦’𝑟𝑒 𝑠𝑜 𝑐𝑢𝑡𝑒 𝑎𝑛𝑑 𝑎𝑓𝑓𝑒𝑐𝑡𝑖𝑜𝑛𝑎𝑡𝑒!!!
-   <p align="center">
-     (𝐼 𝑙𝑖𝑘𝑒 𝑎𝑙𝑙 𝑎𝑛𝑖𝑚𝑎𝑙𝑠, 𝑡ℎ𝑒𝑦’𝑟𝑒 𝑣𝑒𝑟𝑦 𝑐𝑢𝑡𝑒.)
 <p align="center">
  <img src="ibPpI_ecMNPVUx2_W8od.gif">
  <p align="center">
