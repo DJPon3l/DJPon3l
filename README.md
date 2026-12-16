@@ -46,6 +46,6 @@
    <p align="center">
      (𝐼 𝑙𝑖𝑘𝑒 𝑎𝑙𝑙 𝑎𝑛𝑖𝑚𝑎𝑙𝑠, 𝑡ℎ𝑒𝑦’𝑟𝑒 𝑣𝑒𝑟𝑦 𝑐𝑢𝑡𝑒.)
 <p align="center">
- <img src="feaf3124fdf0d9a1825c0f93262b8fce.gif">
+ <img src="ibPpI_ecMNPVUx2_W8od.gif">
  <p align="center">
   ℬ𝓎ℯ-𝒷𝓎ℯ :3
