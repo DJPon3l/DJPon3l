@@ -13,7 +13,7 @@
 </table>
 <h1 align="center">★ 457 ★ </h1>
 <p align="center">
-  <img src="unnamed.gif">
+  <img src="51614277_37c82979e4d9.gif">
 <p align="center">
   <img src="-Cn96SfJ3M-3Mmch1fDlmjAmJKcOcqk3MjJDVhYx3nTSNmHdDE0lzGsFd85xTWgoiTq2FT8hTYpFqn0UOkOXGG_B.jpg" width="100%">
 </p>
@@ -38,7 +38,7 @@
   𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒 𝐹𝑟𝑢𝑖𝑡𝑐𝑎𝑘𝑒. 𝐼 𝐽𝑈𝑆𝑇 𝐿𝑂𝑉𝐸 𝐹𝑅𝑈𝐼𝑇𝐶𝐴𝐾𝐸࿔💕
 </p>
  <p align="center">
- <img src="d352da598c7a499ee968f5c61939f892.gif">
+ <img src="2648752_150e3.gif">
  <p align="center">
  <img src="rabbit.gif">
  <p align="center">
