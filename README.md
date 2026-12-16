@@ -2,20 +2,20 @@
   <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="cosmo-dandys-world-cosmo-dandy's-world.gif" width="100%">
+      <img src="n0-w_rdqOhufYxDpOliaZNqgjuQCGd0i-hJQK-YUZTJLHGzDZJtr9hWyTaUBXj8xkY-vv25dJY9h0KTqWxzDwqWz.jpg" width="100%">
     </td>
    
   <td width="50%" valign="top">
-      <h2> 𝔰𝔱𝔯𝔞𝔴𝔟𝔢𝔯𝔯𝔶 𝔯𝔬𝔩𝔩𝔰 </h2>
-      <img spr="images.jpe" width="100%">
+      <h2> 457 </h2>
+      <img spr="qxFYMQ6kx1OI9Smx8TCDAjQ9z1EY-o8NwFHp7MqxOV5H2OlJHBoeRO3FnlPfMGSNonU53hvbKDb30Zj2OCUZFl5l.jpg" width="100%">
     </td>
   </tr>
 </table>
-<h1 align="center">★ 𝒞𝒪𝒮ℳ𝒪 ★ </h1>
+<h1 align="center">★ 457 ★ </h1>
 <p align="center">
   <img src="unnamed.gif">
 <p align="center">
-  <img src="549be3f922de4f979c17b06cabc97657.jpg" width="100%">
+  <img src="-Cn96SfJ3M-3Mmch1fDlmjAmJKcOcqk3MjJDVhYx3nTSNmHdDE0lzGsFd85xTWgoiTq2FT8hTYpFqn0UOkOXGG_B.jpg" width="100%">
 </p>
 
 <h3 align="center">
@@ -28,12 +28,9 @@
   <img src="809e0bc124553c1251821874f87f1498.jpg" width="100%">
 </p>
   <h3 align="center">
- 𝑀𝑦 𝑓𝑎𝑣𝑜𝑟𝑖𝑡𝑒 𝑐ℎ𝑎𝑟𝑎𝑐𝑡𝑒𝑟𝑠 𝑖𝑛 𝐷𝑎𝑛𝑑𝑦’𝑠 𝑊𝑜𝑟𝑙𝑑: 𝐶𝑂𝑆𝑀𝑂, 𝑆𝑃𝑅𝑂𝑈𝑇, 𝑆ℎ𝑒𝑙𝑙𝑦, 𝑉𝑒𝑒, 𝐿𝑜𝑜𝑦𝑒, 𝑌𝑎𝑡𝑡𝑎, 𝐹𝑖𝑛, 𝖢𝗈𝖼𝗈𝖺, 𝖳𝗂𝗌𝗁𝖺, 𝖲𝗈𝗎𝗅𝗏𝖾𝗌𝗍𝖾𝗋  ★
-
+      𝐼 𝑙𝑜𝑣𝑒 𝑆𝑞𝑢𝑖𝑑 𝐺𝑎𝑚𝑒.★
   <p align="center">
-     𝑀𝑜𝑠𝑡 𝑜𝑓𝑡𝑒𝑛, 𝐼’𝑚 𝑐𝑎𝑙𝑙𝑒𝑑 𝑚𝑎𝑖𝑛𝑒𝑟 𝐶𝑜𝑠𝑚𝑜 :3
-  <p align="center">
-     <img src="https://github.com/DJPon3l/DJPon3l/blob/main/hCb_TyhpsJM1ldxg1VgNYrXdLDfatxQrbVl1fdYfjMWmK3WjdLg3IBE4RLHv2G8nLLLYG0PfjRN-zioks94WQN4o.jpg" width="100%">
+     <img src="4QXs6vlHn3OJtXGS2O0WRoxKV4JlnEswAyTHkneFFjq-JnXtXzVQxsusxz-4Isjf1fnSB_9bCjijPBrVWjqY5wgYhqcdFA.jpg" width="100%">
    <p align="left">
     𝐶+𝐻 — 𝑚𝑎𝑦𝑏𝑒… 𝑝𝑟𝑜𝑏𝑎𝑏𝑙𝑦? 𝑊2𝑖 — 𝑝𝑟𝑒𝑓𝑒𝑟𝑎𝑏𝑙𝑦. 𝐶𝑜𝑝𝑦𝑖𝑛𝑔 𝑠𝑘𝑖𝑛𝑠 — 𝑁𝑂, 𝖨’𝗆 𝗇𝗈𝗍 𝗅𝗈𝗈𝗄𝗂𝗇𝗀 𝖿𝗈𝗋 𝗇𝖾𝗐 𝖺𝖼𝗊𝗎𝖺𝗂𝗇𝗍𝖺𝗇𝖼𝖾𝗌!
 </p>
