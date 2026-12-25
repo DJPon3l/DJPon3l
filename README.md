@@ -6,12 +6,12 @@
     </td>
    
   <td width="50%" valign="top">
-      <h2> 457 </h2>
+      <h2> зайцы  </h2>
       <img spr="qxFYMQ6kx1OI9Smx8TCDAjQ9z1EY-o8NwFHp7MqxOV5H2OlJHBoeRO3FnlPfMGSNonU53hvbKDb30Zj2OCUZFl5l.jpg" width="100%">
     </td>
   </tr>
 </table>
-<h1 align="center">★ 457 ★ </h1>
+<h1 align="center">★ Кроля ★ </h1>
 <p align="center">
   <img src="51614277_37c82979e4d9.gif">
 <p align="center">
