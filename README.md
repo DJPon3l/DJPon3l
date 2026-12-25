@@ -2,12 +2,12 @@
   <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="n0-w_rdqOhufYxDpOliaZNqgjuQCGd0i-hJQK-YUZTJLHGzDZJtr9hWyTaUBXj8xkY-vv25dJY9h0KTqWxzDwqWz.jpg" width="100%">
+      <img src="be3996ea4e385194f8fa589c0740445e.jpg" width="100%">
     </td>
    
   <td width="50%" valign="top">
       <h2> зайцы  </h2>
-      <img spr="qxFYMQ6kx1OI9Smx8TCDAjQ9z1EY-o8NwFHp7MqxOV5H2OlJHBoeRO3FnlPfMGSNonU53hvbKDb30Zj2OCUZFl5l.jpg" width="100%">
+      <img spr="be3996ea4e385194f8fa589c0740445e.jpg" width="100%">
     </td>
   </tr>
 </table>
@@ -15,7 +15,7 @@
 <p align="center">
   <img src="51614277_37c82979e4d9.gif">
 <p align="center">
-  <img src="-Cn96SfJ3M-3Mmch1fDlmjAmJKcOcqk3MjJDVhYx3nTSNmHdDE0lzGsFd85xTWgoiTq2FT8hTYpFqn0UOkOXGG_B.jpg" width="100%">
+  <img src="566ed77b94cedf4f00e4ac9f942f8905.jpg" width="100%">
 </p>
 
 <h3 align="center">
@@ -25,12 +25,12 @@
 <h3 align="center">
   𝑌𝑜𝑢 𝑐𝑎𝑛 𝑓𝑖𝑛𝑑 𝑚𝑒 𝑜𝑛 𝑡ℎ𝑒 “𝑅𝑢𝑠𝑠𝑖𝑎𝑛 𝑆𝑒𝑟𝑣𝑒𝑟 𝑁𝑜. 1”; 𝑚𝑜𝑠𝑡 𝑜𝑓𝑡𝑒𝑛, 𝐼’𝑚 𝑜𝑛 𝑡ℎ𝑒 “𝐷𝑎𝑛𝑑𝑦’𝑠 𝑊𝑜𝑟𝑙𝑑” 𝑎𝑛𝑑 “𝐹𝑜𝑟𝑠𝑎𝑘𝑒𝑛𝑠” 𝑧𝑜𝑛𝑒𝑠. 𝐵𝑒𝑠𝑖𝑑𝑒𝑠 𝑡ℎ𝑒𝑠𝑒 𝐹𝐷𝑠, 𝐼’𝑚 𝑎𝑙𝑠𝑜 𝑜𝑛 𝑆𝑜𝑛𝑖𝑐 𝑡ℎ𝑒 𝐻𝑒𝑑𝑔𝑒ℎ𝑜𝑔, 𝐻𝑒𝑙𝑙’𝑠 𝐵𝑒𝑙𝑙𝑠, 𝑣𝑎𝑟𝑖𝑜𝑢𝑠 𝑀𝑖𝑛𝑒𝑐𝑟𝑎𝑓𝑡 𝐹𝐷𝑠 𝑠𝑢𝑐ℎ 𝑎𝑠 𝑉𝑒𝑟𝑖𝑡𝑦, 𝐿𝑦𝑛𝑐ℎ, 𝑖𝑛 𝑡ℎ𝑒 𝐶𝑖𝑟𝑐𝑢𝑠 𝑜𝑓 𝐹𝑟𝑒𝑎𝑘𝑠, 𝑀𝑦 𝐿𝑖𝑡𝑡𝑙𝑒 𝑃𝑜𝑛𝑦, 𝑖𝑛 𝑡ℎ𝑒 𝑀𝑎𝑟𝑣𝑒𝑙 𝑢𝑛𝑖𝑣𝑒𝑟𝑠𝑒 𝑎𝑛𝑑 𝑡ℎ𝑒 𝐴𝑣𝑒𝑛𝑔𝑒𝑟𝑠.
   <p align="center">
-  <img src="qxFYMQ6kx1OI9Smx8TCDAjQ9z1EY-o8NwFHp7MqxOV5H2OlJHBoeRO3FnlPfMGSNonU53hvbKDb30Zj2OCUZFl5l.jpg" width="100%">
+  <img src="2d2699841b01aeeb7991fc13b61f9cfd.jpg" width="100%">
 </p>
   <h3 align="center">
-      
+      𝐻𝑎𝑤𝑎𝑖𝑖𝑎𝑛 𝑑𝑒𝑙𝑖𝑔ℎ𝑡
   <p align="center">
-     <img src="4QXs6vlHn3OJtXGS2O0WRoxKV4JlnEswAyTHkneFFjq-JnXtXzVQxsusxz-4Isjf1fnSB_9bCjijPBrVWjqY5wgYhqcdFA.jpg" width="100%">
+     <img src="be3996ea4e385194f8fa589c0740445e.jpg" width="100%">
    <p align="left">
     𝐶+𝐻 — 𝑚𝑎𝑦𝑏𝑒… 𝑝𝑟𝑜𝑏𝑎𝑏𝑙𝑦? 𝑊2𝑖 — 𝑝𝑟𝑒𝑓𝑒𝑟𝑎𝑏𝑙𝑦. 𝐶𝑜𝑝𝑦𝑖𝑛𝑔 𝑠𝑘𝑖𝑛𝑠 — 𝑁𝑂, 𝖨’𝗆 𝗇𝗈𝗍 𝗅𝗈𝗈𝗄𝗂𝗇𝗀 𝖿𝗈𝗋 𝗇𝖾𝗐 𝖺𝖼𝗊𝗎𝖺𝗂𝗇𝗍𝖺𝗇𝖼𝖾𝗌!
 </p>
