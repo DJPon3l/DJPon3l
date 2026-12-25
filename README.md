@@ -28,14 +28,14 @@
   <img src="qxFYMQ6kx1OI9Smx8TCDAjQ9z1EY-o8NwFHp7MqxOV5H2OlJHBoeRO3FnlPfMGSNonU53hvbKDb30Zj2OCUZFl5l.jpg" width="100%">
 </p>
   <h3 align="center">
-      𝐼 𝑙𝑜𝑣𝑒 𝑆𝑞𝑢𝑖𝑑 𝐺𝑎𝑚𝑒.★
+      
   <p align="center">
      <img src="4QXs6vlHn3OJtXGS2O0WRoxKV4JlnEswAyTHkneFFjq-JnXtXzVQxsusxz-4Isjf1fnSB_9bCjijPBrVWjqY5wgYhqcdFA.jpg" width="100%">
    <p align="left">
     𝐶+𝐻 — 𝑚𝑎𝑦𝑏𝑒… 𝑝𝑟𝑜𝑏𝑎𝑏𝑙𝑦? 𝑊2𝑖 — 𝑝𝑟𝑒𝑓𝑒𝑟𝑎𝑏𝑙𝑦. 𝐶𝑜𝑝𝑦𝑖𝑛𝑔 𝑠𝑘𝑖𝑛𝑠 — 𝑁𝑂, 𝖨’𝗆 𝗇𝗈𝗍 𝗅𝗈𝗈𝗄𝗂𝗇𝗀 𝖿𝗈𝗋 𝗇𝖾𝗐 𝖺𝖼𝗊𝗎𝖺𝗂𝗇𝗍𝖺𝗇𝖼𝖾𝗌!
 </p>
 <p align="center">
-   𝐼 𝐽𝑈𝑆𝑇 𝐿𝑂𝑉𝐸 457 ࿔💕
+   
 </p>
  <p align="center">
  <img src="2648752_150e3.gif">
