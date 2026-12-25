@@ -2,16 +2,16 @@
   <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="be3996ea4e385194f8fa589c0740445e.jpg" width="100%">
+      <img src="10fa2908bec11dbd5d653c3cd111bf84.jpg" width="100%">
     </td>
    
   <td width="50%" valign="top">
-      <h2> зайцы  </h2>
+      <h2>  𝐼’𝑚 𝑓𝑙𝑦𝑖𝑛𝑔 𝑎𝑤𝑎𝑦 𝑜𝑛 𝑎 𝑈𝐹𝑂 </h2>
       <img spr="be3996ea4e385194f8fa589c0740445e.jpg" width="100%">
     </td>
   </tr>
 </table>
-<h1 align="center">★ Кроля ★ </h1>
+<h1 align="center">★ 𝐻𝑎𝑤𝑎𝑖𝑖𝑎𝑛 𝑟𝑎𝑏𝑏𝑖𝑡𝑠 ★ </h1>
 <p align="center">
   <img src="51614277_37c82979e4d9.gif">
 <p align="center">
